@@ -96,3 +96,7 @@ sample/CsmpAgentLib_sample -d 2020::2020 -min 10 -max 100 -eid 00173B1122334455
 - For non-Linux targets, set the correct `CC=` in the target Makefile.
 - The `efr32_wisun` target needs the Simplicity SDK and a Wi-SUN border router; see `Vendors/Silabs/Readme.md`.
 - Renesas Wi-SUN FAN integration notes live under `Vendors/Renesas/Readme.md`.
+
+## CI policy
+
+Never use GitHub Actions in this project. Do not create or commit `.github/workflows/` files, ever. If automation is needed, run it locally.
